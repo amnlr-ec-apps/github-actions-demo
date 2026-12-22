@@ -15,5 +15,6 @@ jobs:
     - name: Greeting
       run: echo "welcome to Github Workflow"
     - name: runner details
-      run: echo "usr Name"
+      run: | 
+      echo "usr Name"
       uname -a
