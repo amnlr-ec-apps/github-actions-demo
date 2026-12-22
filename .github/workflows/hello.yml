@@ -1,1 +1,19 @@
+name: Github Actions Pipeline
+on:
+  push:
+    branches: master
+  pull_request:
+    branches: master
+  workflow_dispatch:
 
+permissions:
+  contents: read
+
+jobs:
+  runs-on: ubuntu-latest
+  hello:
+    - name: Greeting
+      run: echo "welcome to Github Workflow"
+    - name: runner details
+      run: echo "usr Name"
+      uname -a
