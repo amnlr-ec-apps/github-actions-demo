@@ -10,11 +10,12 @@ permissions:
   contents: read
 
 jobs:
-  runs-on: ubuntu-latest
   hello:
-    - name: Greeting
-      run: echo "welcome to Github Workflow"
-    - name: runner details
-      run: | 
-        echo "usr Name"
-        uname -a
+    runs-on: ubuntu-latest
+    steps:
+      - name: Greeting
+        run: echo "welcome to Github Workflow"
+      - name: runner details
+        run: | 
+          echo "usr Name"
+          uname -a
