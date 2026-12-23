@@ -17,10 +17,10 @@ jobs:
     runs-on: ubuntu-latest
   steps:
     - name: checkout code
-      uses: actions/checout@v4
+      uses: actions/checkout@v4
 
     - name: setup node js
-      uses: actions/node@v4
+      uses: actions/setup-node@v4
       with:
         node-versions: '22'
 
