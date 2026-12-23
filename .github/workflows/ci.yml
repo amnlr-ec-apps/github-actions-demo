@@ -16,7 +16,7 @@ jobs:
     name: Build and Test
     runs-on: ubuntu-latest
   steps:
-    - name: checkout_code
+    - name: checkout code
       uses: actions/checout@v4
 
     - name: setup node js
