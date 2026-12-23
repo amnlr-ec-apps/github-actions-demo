@@ -1,1 +1,14 @@
-
+{
+  "name": "github-actions-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GitHub Actions CI CD Demo",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test",
+    "build": "node --check app.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
